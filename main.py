@@ -1,4 +1,7 @@
-"""Write the Monday one-line excuse entry to /output/entry.txt."""
+"""Write the Monday one-line excuse entry to /output/entry.txt.
+
+One line, 79 characters, punchline on the final word.
+"""
 import os
 
 LINE = "My alarm rang, I got up, my blanket tackled me, and Monday is pressing charges."
